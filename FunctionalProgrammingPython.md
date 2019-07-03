@@ -23,3 +23,4 @@ Operator -> 연산자를 함수로 만들어서 사용.
 - operator : 모든 연산자를 함수로 바꾼다.
 
 higher order function -> 인자를 함수로
+
