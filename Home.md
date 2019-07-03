@@ -1,10 +1,10 @@
 Welcome to the python wiki!
 
 
-* [[Functional Programming Python]]
-* [[Python 3.7 official reference]]
+##  [[Functional Programming Python]]
+## [[Python 3.7 official reference]]
 > https://docs.python.org/ko/3/
-* [[deepen Python class]]
+## [[deepen Python class]]
 
 1. 수업 내용 정리 - 7월 첫째주 
 2. 공식 문서(공홈, Open Source)정리 - 7월 둘째주
