@@ -28,3 +28,8 @@ higher order function -> 인자를 함수로
 
 > 오컴의 면도날
 
+덕 타이핑
+
+Recursion : 파이썬에서는 꼬리함수처리 지원을 해주지 않아서 따로 처리를 해줘야한다.
+
+Eliminating Loop : for문*을 안쓴다.
