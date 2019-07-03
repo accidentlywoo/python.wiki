@@ -4,13 +4,19 @@
 ### What is Functional Programming?
 
 for쓸때 10줄이상 가독성 떨어진다.
+
 Functions are first class(objects). That is, everything you can do with "data"="값"
+
 꼬리재귀를 언어자체에서 제거해주지 않는다.
+
 '함수는 한꺼번에 처리를 할 때 사용한다'-> 하나씩처리하는 기능에서 안좋다.
+
 side effect issue 
+
 cf) global variable
 
 Python is most definitely not a "pure functional programming language"
+
 Operator -> 연산자를 함수로 만들어서 사용.
 - itertools
 - functools
