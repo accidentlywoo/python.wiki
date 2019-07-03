@@ -1,4 +1,4 @@
 Welcome to the python wiki!
 
 
-* [[FunctionalProgrammingPython]]
+* [[Functional Programming Python]]
