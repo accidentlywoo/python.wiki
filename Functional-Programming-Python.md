@@ -41,3 +41,16 @@ Eliminating Loop : for문*을 안쓴다.
 3. Lazy Evaluation
 4. Higher-Order Functions
 
+### Preface
+**What Is Functional Programming?**
+Personally, I would roughly characterize functional programming as having at least several of the following characteristics. Languages that get called functional make these things easy, and make other things either hard or impossible
+* Functions are first class (objects). That is, everything you can do with "data" can be done with functions themselves (such as passing a function to another function).
+* Recursion is used as a primary control structure. In some languages, no other "loop" construct exists.
+* There is a focus on list processing (for example, it is the source of the name Lisp). Lists are often used with recursion on sublists as a substitute for loops.
+* "Pure" functional languages eschew side effects. This excludes the almost ubiquitous pattern in imperative languages of assigning first one, then another value to the same variable to track the program state
+> "Pure" functional languages eschew side effects. 순수성은 사이드 이팩트를 피한다. But 파이썬은 순수하지 않다.
+* Functional programming either discourages or outright disallows statements, and instead works with the evaluation of expressions (in other word, functions plus arguments). In the pure case, one program is one expression (plus supporting definitions).
+* Functional programming worries about what is to be computed rather than how it is to be computed.
+* Much functional programming utilizes "higher order" functionas (in other words, functions that operate on functions that operate on functions).
+
+
