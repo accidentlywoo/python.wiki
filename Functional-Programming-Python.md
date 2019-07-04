@@ -1,7 +1,7 @@
 # FunctionalProgrammingPython
 > open source book 번역 정리
 
-### What is Functional Programming?
+### Class ShortCut
 
 for쓸때 10줄이상 가독성 떨어진다.
 
@@ -33,3 +33,11 @@ higher order function -> 인자를 함수로
 Recursion : 파이썬에서는 꼬리함수처리 지원을 해주지 않아서 따로 처리를 해줘야한다.
 
 Eliminating Loop : for문*을 안쓴다.
+
+## Index
+0. Preface
+1. (Avoiding) Flow Control
+2. Callables
+3. Lazy Evaluation
+4. Higher-Order Functions
+
