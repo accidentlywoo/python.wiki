@@ -8,3 +8,4 @@ Python은 가비지 콜렉터를 조작할 수있다.
 __subclass__ : 상속 받을 얘를 지정할 수 있다.
 
 ** Unpacking 기법 정리
+
