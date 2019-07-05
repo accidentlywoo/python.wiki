@@ -5,6 +5,7 @@ Welcome to the python wiki!
 ## [[Python 3.7 official reference]]
 > https://docs.python.org/ko/3/
 ## [[deepen Python class]]
+## [[Python OOP]]
 
 ## [[Dynamic programming]]
 
