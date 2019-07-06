@@ -6,7 +6,7 @@ Welcome to the python wiki!
 > https://docs.python.org/ko/3/
 ## [[deepen Python class]]
 ## [[Python OOP]]
-## [[Oficial Site tutorial]]
+## [[Official Site tutorial]]
 
 ## [[Dynamic programming]]
 
